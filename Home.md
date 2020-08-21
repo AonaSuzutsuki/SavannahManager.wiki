@@ -14,15 +14,4 @@ I thought it was exactly so I used it.
 Thank you very much.  
 
 # Ugage
-
-
-# Donation
-BTC: 1DgYbNmZ4Ka3rcFWVUXvaPDiwcSUckKvFU  
-ETH: 0xF38a082c5E2F222558071BdbcdAa7FE98580811b  
-DOGE: DPQPwrjQXZndguKppSpiTiP21bFYzhuaUY  
-MONA: P9Py7EubLvrYaPzQDKx3mW36AxxniB8J8S  
-ZNY: ZfbDqN81h3wHTMaSupDAKQTguL8fcQyHUY  
-
-Thank you for using.  
-I'd appreciate your donating to the activities.  
-I will use it to motivation maintenance and activity expenses.  
+[Usage](Usage)  

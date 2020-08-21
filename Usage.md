@@ -113,4 +113,3 @@ Click here to select the command you want to issue.
 
 ![user2](Images/SavannahManager2/user2.png)  
 
-## Backup and restore
