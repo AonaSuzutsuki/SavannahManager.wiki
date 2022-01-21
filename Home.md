@@ -13,5 +13,18 @@ The name was from the acquaintance and he said  "Ease management ('Saboreru' on 
 I thought it was exactly so I used it.  
 Thank you very much.  
 
-# Ugage
+# Ugage (EN)
+WIP.
+
 [Usage](Usage)  
+
+
+# 使い方 (JP)
+WIP.
+
+## 初期設定
+1. [初期設定](Init.ja)  
+
+## サーバ起動
+1. [ローカルサーバ起動](LocalServer.ja)  
+2. [SSH経由でサーバ起動]()
