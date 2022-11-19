@@ -14,9 +14,12 @@ I thought it was exactly so I used it.
 Thank you very much.  
 
 # Ugage (EN)
-WIP.
+WIP.  
 
 [Usage](Usage)  
+
+## Analyze logs
+1. [Analyze logs](AnalyzeLog) 
 
 # 注意 (JP)
 当ソフトで発生した不利益は一切保証しかねますのでご了承ください。  
@@ -43,3 +46,12 @@ WIP.
 
 ## サーバコンフィグ
 1. サーバコンフィグを編集する
+
+## ログ解析
+1. [ログを解析する](AnalyzeLog.ja)  
+
+## 設定
+### その他
+1. ベータモード
+2. 自動アップデートチェック
+3. パスワードを暗号化する
