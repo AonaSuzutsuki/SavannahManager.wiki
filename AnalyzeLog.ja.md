@@ -69,3 +69,12 @@ Savannah Manager v2.6.52.0からSavannah Managerが出力したログファイ�
 
 ファイルへ出力する場合は「Save」ボタンをクリックし、保存先を選択します。  
 保存ダイアログに従って保存すると完了です。  
+
+
+## 異なるクライアントのログを解析する
+7dtdのTelnetが出力するログであればSavannah Managerでも解析が可能です。  
+現段階では個別に読み込むことができないため、以下のディレクトリに*.logファイルとして保存することで読み込むことができます。  
+
+[Savannah Manager 2のディレクトリ]\\logs
+
+ex: D:\\Tools\\SavannahManager2\\logs

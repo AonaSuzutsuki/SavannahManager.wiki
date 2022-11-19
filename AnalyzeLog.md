@@ -69,3 +69,12 @@ You can save the text to a file, or you can select all of the text, copy it, and
 
 To output to a file, click the "Save" button and select a destination.  
 Follow the save dialog to save the file and you are done.  
+
+
+## Analyze logs exported another clients
+Savannah Manager can analyze them if the logs are output by 7dtd's Telnet.  
+Now it is not possible to read them for  Savannah Manager individually at this stage, they can be read by saving them as *.log files in the following directory  
+
+[The directory of Savannah Manager 2]\\logs
+
+ex: D:\\Tools\\SavannahManager2\\logs
