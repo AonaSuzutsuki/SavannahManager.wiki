@@ -2,11 +2,11 @@
 The log files output by Savannah Manager from Savannah Manager v2.6.52.0 can be analyzed and information can be output in TSV format.  
 
 ## Open Log Viewer
-![1](images/AnalyzeLog/En/1.png)  
+![1](Images/AnalyzeLog/En/1.png)  
 The log viewer can be opened from "Tools -> Log Viewer".  
 
 ## See Analysis Results
-![2](images/AnalyzeLog/Ja/2.png)  
+![2](Images/AnalyzeLog/Ja/2.png)  
 You will see a list of log files output by Savannah Manager 2 in the list on the left when you open the Log Viewer.  
 Click a log of the day you want see and the log is displayed to right column.
 
@@ -14,12 +14,12 @@ Click a log of the day you want see and the log is displayed to right column.
 The "Log" tab displays the contents of the log file as is.  
 Initially the amount of information displayed is small to reduce memory consumption, but as you scroll through, the continuation will be loaded sequentially.  
 
-![3](images/AnalyzeLog/Ja/3.png)  
+![3](Images/AnalyzeLog/Ja/3.png)  
 To search for a specific string, enter search word in the "Filter" field and click the "Apply" button to search the log contents and display the hit lines.  
 Advanced searches using regular expression patterns are also possible.  
 
 ### Player
-![4](images/AnalyzeLog/Ja/4.png)  
+![4](Images/AnalyzeLog/Ja/4.png)  
 The "Players" tab lists all players who have logged in/logged out.  
 The information displayed is as follows.  
 
@@ -36,7 +36,7 @@ The information displayed is as follows.
 \*Support only a20 in Savannah Manager v2.6.52.0.  
 
 ### Chat
-![5](images/AnalyzeLog/Ja/5.png)  
+![5](Images/AnalyzeLog/Ja/5.png)  
 The "Chat" tab displays the chat messages that users have said, along with the date, time, and name.  
 Chat from the server is also supported for display.  
 
@@ -45,19 +45,19 @@ Chat from the server is also supported for display.
 
 ## Export results to file
 ### Player
-![6](images/AnalyzeLog/Ja/6.png)  
+![6](Images/AnalyzeLog/Ja/6.png)  
 To output the player analysis results in TSV format, right-click on the player list and click "Export Players to File.  
 \*"Tools" to "Export Player" is the same function.  
 
 
 ### Chat
-![8](images/AnalyzeLog/Ja/8.png)  
+![8](Images/AnalyzeLog/Ja/8.png)  
 To output the chat analysis results in TSV format, right-click on the player list and click "Export Chats to File.  
 \*"Tools" to "Export Chat" is the same function.  
 
 
 ### Log Export
-![7](images/AnalyzeLog/Ja/7.png)  
+![7](Images/AnalyzeLog/Ja/7.png)  
 The "Log Export" screen will open on both player and chat.  
 
 The "Column Definition" list on the left shows the order of the items to be output.  

@@ -2,11 +2,11 @@
 Savannah Manager v2.6.52.0からSavannah Managerが出力したログファイルを解析し、必要に応じて情報をTSV形式で出力することが可能です。  
 
 ## ログビューアーを開く
-![1](images/AnalyzeLog/Ja/1.png)  
+![1](Images/AnalyzeLog/Ja/1.png)  
 ログビューアーは「ツール -> Log Viewer」より開くことができます。  
 
 ## 解析結果を見る
-![2](images/AnalyzeLog/Ja/2.png)  
+![2](Images/AnalyzeLog/Ja/2.png)  
 ログビューアーを開くと、左のリストにSavannah Manager 2が出力したログ一覧が表示されます。  
 表示したい日付のログをクリックし、選択すると右側にログが表示されます。  
 
@@ -14,12 +14,12 @@ Savannah Manager v2.6.52.0からSavannah Managerが出力したログファイ�
 「Log」のタブではログファイルの内容がそのまま表示されます。  
 最初はメモリ消費の軽減のために表示量が少なくなっていますが、スクロールしていくと順次続きが読み込まれます。  
 
-![3](images/AnalyzeLog/Ja/3.png)  
+![3](Images/AnalyzeLog/Ja/3.png)  
 特定の文字列を検索したい場合は「Filter」に入力し、「Apply」ボタンをクリックすることでログ内容を検索してヒットする行を表示します。  
 検索には正規表現を用いているため、正規表現パターンで高度な検索も可能です。  
 
 ### Player
-![4](images/AnalyzeLog/Ja/4.png)  
+![4](Images/AnalyzeLog/Ja/4.png)  
 「Player」タブではログイン/ログアウトしたプレイヤーを一覧で表示します。  
 表示される情報は以下の通りです。  
 
@@ -36,7 +36,7 @@ Savannah Manager v2.6.52.0からSavannah Managerが出力したログファイ�
 なお、Savannah Manager v2.6.52.0現在はa20のみ解析に対応しています。  
 
 ### Chat
-![5](images/AnalyzeLog/Ja/5.png)  
+![5](Images/AnalyzeLog/Ja/5.png)  
 「Chat」タブではユーザが発言したチャットメッセージを日時と名前をあわせて表示します。  
 サーバからのチャットも表示に対応しています。  
 
@@ -45,19 +45,19 @@ Savannah Manager v2.6.52.0からSavannah Managerが出力したログファイ�
 
 ## 解析結果を出力する
 ### Player
-![6](images/AnalyzeLog/Ja/6.png)  
+![6](Images/AnalyzeLog/Ja/6.png)  
 プレイヤーの解析結果をTSV形式で出力するにはプレイヤー一覧を右クリックし、「Export Players to File」をクリックします。  
 また、「Tools」の「Export Player」も同じです。  
 
 
 ### Chat
-![8](images/AnalyzeLog/Ja/8.png)  
+![8](Images/AnalyzeLog/Ja/8.png)  
 チャットの解析結果をTSV形式で出力するにはチャット一覧を右クリックし、「Export Chats to File」をクリックします。  
 また、「Tools」の「Export Chat」も同じです。  
 
 
 ### Log Export
-![7](images/AnalyzeLog/Ja/7.png)  
+![7](Images/AnalyzeLog/Ja/7.png)  
 プレイヤー・チャット共通して出力する場合は「Log Export」画面が開きます。  
 
 左の「Column Definition」のリストでは出力する項目の順番が表示されます。  
