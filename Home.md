@@ -36,7 +36,7 @@ WIP.
 3. [サーバを停止する](StopServer.ja)  
 
 ## Telnet
-1. Telnetで接続する / 切断する
+1. [Telnetで接続する / 切断する](ConnectTelnet.ja)
 
 ## サーバを管理する
 1. コマンドを実行
